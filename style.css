@@ -409,3 +409,10 @@ html[dir="rtl"] .lb__next svg { transform: scaleX(-1); }
 .gal__more .btn small { font-size: 0.85em; opacity: 0.7; }
 @media (max-width: 960px) { .gitem--big { grid-column: span 2; grid-row: span 3; } }
 .gitem--wide img { object-position: 50% 64%; }
+/* footer credit */
+.foot__credit { font-family: "Josefin Sans", system-ui, sans-serif; font-size: 12px; letter-spacing: 0.14em; color: var(--cream-t); transition: color 0.25s; }
+.foot__credit b { font-weight: 400; color: var(--stone); border-bottom: 1px solid var(--persimmon); padding-bottom: 2px; transition: color 0.25s; }
+.foot__credit:hover, .foot__credit:hover b { color: var(--persimmon); }
+/* keep footer text clear of the floating chat + WhatsApp buttons */
+.foot { padding-inline-end: max(var(--pad), 140px); }
+@media (max-width: 960px) { .foot { padding-inline-end: 92px; } }
