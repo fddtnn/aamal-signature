@@ -399,3 +399,13 @@ html[dir="rtl"] .lb__next svg { transform: scaleX(-1); }
 .kh__curtain i:first-child { left: 0; transform-origin: left center; }
 .kh__curtain i:last-child { right: 0; transform-origin: right center; }
 .kh__curtain i:last-child::before { transform: scaleX(-1); }
+/* projects v2: wide featured frames + bento gallery with "view all" */
+@media (min-width: 961px) { .feat__frames { height: auto; aspect-ratio: 16 / 10; max-height: 78vh; } }
+.gitem--big { grid-column: span 2; grid-row: span 4; }
+.gal.is-collapsed[data-f="all"] .gitem.is-extra { display: none; }
+.gal__more { display: none; justify-content: center; margin-top: clamp(28px, 4vh, 44px); }
+.gal.is-collapsed[data-f="all"] .gal__more { display: flex; }
+.gal__more .btn { color: var(--ink); border-color: var(--ink); }
+.gal__more .btn small { font-size: 0.85em; opacity: 0.7; }
+@media (max-width: 960px) { .gitem--big { grid-column: span 2; grid-row: span 3; } }
+.gitem--wide img { object-position: 50% 64%; }

@@ -75,9 +75,17 @@
   frames.forEach(function (f, i) { f.style.cursor = "zoom-in"; f.addEventListener("click", function () { open(featItems, i); }); });
 
   /* ---------- gallery filter ---------- */
-  var gItems = $$(".gitem");
+  var gItems = $$(".gitem"), galEl = $(".gal");
+  var moreBtn = $(".gal__more button");
+  if (moreBtn) moreBtn.addEventListener("click", function () {
+    galEl.classList.remove("is-collapsed");
+    var extra = gItems.filter(function (g) { return g.classList.contains("is-extra"); });
+    if (window.ScrollTrigger) window.ScrollTrigger.refresh();
+    if (window.gsap && !reduce) window.gsap.fromTo(extra, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6, stagger: 0.04, ease: "power3.out" });
+    if (extra[0]) extra[0].focus({ preventScroll: true });
+  });
   function galList() {
-    return gItems.filter(function (g) { return !g.classList.contains("is-out"); }).map(function (g) {
+    return gItems.filter(function (g) { return g.offsetParent !== null; }).map(function (g) {
       return { el: g, src: g.dataset.full, cap: function () { return g.getAttribute("data-cap-" + L()); } };
     });
   }
@@ -88,10 +96,10 @@
     b.addEventListener("click", function () {
       $$(".gal__filters button").forEach(function (x) { x.classList.toggle("is-on", x === b); x.setAttribute("aria-pressed", String(x === b)); });
       var f = b.dataset.f;
-      var apply = function () { gItems.forEach(function (g) { g.classList.toggle("is-out", f !== "all" && g.dataset.cat !== f); }); if (window.ScrollTrigger) window.ScrollTrigger.refresh(); };
+      var apply = function () { galEl.setAttribute("data-f", f); gItems.forEach(function (g) { g.classList.toggle("is-out", f !== "all" && g.dataset.cat !== f); }); if (window.ScrollTrigger) window.ScrollTrigger.refresh(); };
       if (window.gsap && !reduce) {
         window.gsap.to(gItems, { opacity: 0, y: 14, duration: 0.2, onComplete: function () {
-          apply(); window.gsap.fromTo(gItems.filter(function (g) { return !g.classList.contains("is-out"); }), { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.55, stagger: 0.05, ease: "power3.out" });
+          apply(); window.gsap.fromTo(gItems.filter(function (g) { return g.offsetParent !== null; }), { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.55, stagger: 0.05, ease: "power3.out" });
         } });
       } else apply();
     });
@@ -125,5 +133,5 @@
     gsap.from(".feat__text > *", { y: 30, opacity: 0, duration: 1, stagger: 0.08, ease: "power3.out", scrollTrigger: { trigger: ".feat", start: "top 70%" } });
     return function () { tl.kill(); frames.forEach(function (f) { f.style.clipPath = ""; }); };
   });
-  gsap.from(gItems, { opacity: 0, y: 40, duration: 1, stagger: 0.07, ease: "power3.out", scrollTrigger: { trigger: ".gal__grid", start: "top 80%" } });
+  gsap.from(gItems.filter(function (g) { return !g.classList.contains("is-extra"); }), { opacity: 0, y: 40, duration: 1, stagger: 0.07, ease: "power3.out", scrollTrigger: { trigger: ".gal__grid", start: "top 80%" } });
 })();
