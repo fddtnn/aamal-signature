@@ -89,7 +89,7 @@ html[dir="rtl"] .btn svg { transform: scaleX(-1); }
 .kh__shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 20, 15, 0.45), rgba(10, 20, 15, 0.1) 40%, rgba(10, 20, 15, 0.75)); opacity: 0; pointer-events: none; }
 /* sits just under the keyhole: mask top = (H - maskH) * 0.42, maskH = width * 1.6 */
 .kh__brand { position: absolute; left: 50%; top: calc((100svh - min(30vh, 210px) * 1.6) * 0.42 + min(30vh, 210px) * 1.6 + 22px); transform: translateX(-50%); text-align: center; width: min(90vw, 420px); }
-.kh__brand p { margin-top: 18px; color: var(--cream-t); font-size: 15px; max-width: 34ch; }
+.kh__brand p { margin: 18px auto 0; color: var(--cream-t); font-size: 15px; max-width: 34ch; }
 .kh__after { position: absolute; inset-inline: var(--pad); bottom: clamp(36px, 9vh, 90px); display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; opacity: 0; }
 .kh__after .h1 { max-width: 13ch; }
 .kh__after p { max-width: 36ch; color: rgba(232, 225, 213, 0.86); }
@@ -390,3 +390,5 @@ html[dir="rtl"] .lb__next svg { transform: scaleX(-1); }
 .book__count b { color: var(--persimmon); }
 .book__bar i { background: var(--persimmon); height: 2px; }
 .book__bar { overflow: visible; }
+/* keep the hero paragraph clear of the floating chat button */
+@media (min-width: 961px) { .kh__after p { margin-inline-end: 120px; } }
