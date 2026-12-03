@@ -392,3 +392,10 @@ html[dir="rtl"] .lb__next svg { transform: scaleX(-1); }
 .book__bar { overflow: visible; }
 /* keep the hero paragraph clear of the floating chat button */
 @media (min-width: 961px) { .kh__after p { margin-inline-end: 120px; } }
+/* sheer curtain inside the keyhole (replaces the reeded-glass blur) */
+.kh__curtain { position: absolute; width: var(--ks); height: calc(var(--ks) * 1.6); left: calc((100% - var(--ks)) * 0.5); top: calc((100% - var(--ks) * 1.6) * 0.42); overflow: hidden; }
+.kh__curtain i { position: absolute; top: -1%; height: 102%; width: 56%; will-change: transform; box-shadow: 0 0 16px rgba(0, 0, 0, 0.12); }
+.kh__curtain i::before { content: ""; position: absolute; inset: 0; background: url("assets/img/sheer.webp") center / cover no-repeat; }
+.kh__curtain i:first-child { left: 0; transform-origin: left center; }
+.kh__curtain i:last-child { right: 0; transform-origin: right center; }
+.kh__curtain i:last-child::before { transform: scaleX(-1); }
