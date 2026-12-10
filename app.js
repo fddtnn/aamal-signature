@@ -196,3 +196,25 @@
     gsap.fromTo(img, { yPercent: -5, scale: 1.1 }, { yPercent: 5, scale: 1.1, ease: "none", scrollTrigger: { trigger: img.parentElement, start: "top bottom", end: "bottom top", scrub: true } });
   });
 })();
+
+/* day / night toggle — choice saved; first visit follows the device setting */
+(function () {
+  "use strict";
+  var root = document.documentElement, btn = document.querySelector(".nav__theme");
+  var meta = document.querySelector('meta[name="theme-color"]');
+  function paint() {
+    var dark = root.getAttribute("data-theme") === "dark";
+    if (btn) btn.setAttribute("aria-pressed", dark ? "true" : "false");
+    if (meta) meta.setAttribute("content", dark ? "#0a1512" : "#13261d");
+  }
+  paint();
+  if (!btn) return;
+  btn.addEventListener("click", function () {
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.classList.add("theme-anim");
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("aa5-theme", next); } catch (e) {}
+    paint();
+    setTimeout(function () { root.classList.remove("theme-anim"); }, 650);
+  });
+})();
