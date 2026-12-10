@@ -435,10 +435,10 @@ html[dir="rtl"] .lb__next svg { transform: scaleX(-1); }
 
 /* coverflow slider */
 .tflow { --tw: min(600px, 50vw); }
-.tflow__stage { position: relative; height: calc(var(--tw) * 0.75); perspective: 1700px; transition: height 0.7s cubic-bezier(.2,.7,.2,1); }
+.tflow__stage { position: relative; touch-action: pan-y; user-select: none; -webkit-user-select: none; height: calc(var(--tw) * 0.75); perspective: 1700px; transition: height 0.7s cubic-bezier(.2,.7,.2,1); }
 .tflow__track { position: absolute; inset: 0; transform-style: preserve-3d; }
-.tcard { position: absolute; top: 0; left: 50%; width: var(--tw); margin-left: calc(var(--tw) / -2); transition: transform 0.8s cubic-bezier(.2,.7,.2,1), opacity 0.8s, filter 0.8s; will-change: transform; }
-.tflow.is-auto .tcard { transition-duration: 1.5s; }
+.tcard { position: absolute; top: 0; left: 50%; width: var(--tw); margin-left: calc(var(--tw) / -2); will-change: transform; }
+.tflow.is-open .tcard { transition: opacity 0.5s, filter 0.5s; }
 .tcard__face { position: relative; display: block; width: 100%; aspect-ratio: 4 / 3; padding: 0; border: 0; overflow: hidden; cursor: pointer; background: #d9d1c2; box-shadow: 0 34px 60px -34px rgba(18, 48, 42, 0.55); text-align: start; color: var(--stone); }
 .tcard__face img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.4s cubic-bezier(.2,.7,.2,1); }
 .tcard.is-cur .tcard__face:hover img { transform: scale(1.04); }
