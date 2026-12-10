@@ -1,5 +1,5 @@
 /* Aamal Al Arab — Signature: curtain-tracks coverflow.
-   Glides continuously; a resting cursor or finger holds it, lifting it lets it carry on.
+   Glides like 7houses (rest, then a slow glide); a resting cursor or finger holds it, lifting it lets it carry on.
    Tap the front photo to stop it and drop its details down. */
 (function () {
   "use strict";
@@ -13,8 +13,8 @@
   var countEl = flow.querySelector(".tflow__count b");
   var n = cards.length;
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var MS_PER_CARD = 4800;             // calm glide: one card every ~4.8 s, never stopping
-  var pos = 0, target = null, cur = -1;
+  var AUTO_MS = 3800, GLIDE_MS = 1600; // same rhythm as 7houses: rest 3.8 s, then a slow 1.6 s glide
+  var pos = 0, target = null, tw = null, wait = 0, cur = -1;
   var hover = false, held = false, open = false, inView = false, dragging = false;
   var rtl = function () { return root.dir === "rtl"; };
   var mod = function (a) { return ((a % n) + n) % n; };
@@ -49,18 +49,25 @@
     }
   }
 
-  function moving() { return !reduce && !hover && !held && !open && !dragging && inView && target === null; }
+  function moving() { return !reduce && !hover && !held && !open && !dragging && inView; }
 
+  var ease = function (x) { return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+  function glide(to, dur) {
+    target = to;
+    if (reduce) { pos = to; target = null; tw = null; render(); return; }
+    tw = { from: pos, to: to, t0: performance.now(), dur: dur };
+  }
   var last = 0;
   function tick(t) {
     var dt = last ? Math.min(64, t - last) : 16; last = t;
-    if (target !== null) {
-      var diff = target - pos, k = 1 - Math.pow(0.0025, dt / 1000 * 1.6);   // smooth ease-out
-      if (Math.abs(diff) < 0.002) { pos = target; target = null; } else pos += diff * k;
+    if (tw) {
+      var p = Math.min(1, (t - tw.t0) / tw.dur);
+      pos = tw.from + (tw.to - tw.from) * ease(p);
+      if (p >= 1) { pos = tw.to; tw = null; target = null; }
       render();
     } else if (moving()) {
-      pos += dt / MS_PER_CARD;
-      render();
+      wait += dt;                                  // rest on the photo, then glide to the next
+      if (wait >= AUTO_MS) { wait = 0; glide(Math.round(pos) + 1, GLIDE_MS); }
     }
     requestAnimationFrame(tick);
   }
@@ -71,8 +78,8 @@
     var base = Math.round(target !== null ? target : pos), d = mod(k) - mod(base);
     if (d > n / 2) d -= n;
     if (d < -n / 2) d += n;
-    target = base + d;
-    if (reduce) { pos = target; target = null; render(); }
+    wait = 0;
+    glide(base + d, 800);
   }
 
   function fitOpen() {
@@ -80,7 +87,7 @@
     stage.style.height = (faces[cur].offsetHeight + c.querySelector(".tcard__det-in").scrollHeight + 46) + "px";
   }
   function openCard() {
-    target = Math.round(pos);
+    if (pos !== Math.round(pos)) glide(Math.round(pos), 500);
     open = true;
     flow.classList.add("is-open"); cards[cur].classList.add("is-open");
     faces[cur].setAttribute("aria-expanded", "true");
@@ -92,7 +99,7 @@
     cards.forEach(function (c, k) { c.classList.remove("is-open"); faces[k].setAttribute("aria-expanded", "false"); });
     flow.classList.remove("is-open");
     stage.style.height = "";
-    open = false;
+    open = false; wait = 0;
     render();
     refreshST();
   }
@@ -118,18 +125,18 @@
     goTo(cur + (fwd ? 1 : -1));
   });
   /* keyboard users: hold while a photo has focus */
-  stage.addEventListener("focusin", function () { hover = true; });
+  stage.addEventListener("focusin", function (e) { var t = e.target; try { if (t.matches(":focus-visible")) hover = true; } catch (x) {} });
   stage.addEventListener("focusout", function () { hover = false; });
 
   /* cursor resting on the slider holds it; moving off lets it glide on */
-  stage.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") hover = true; });
+  stage.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") { hover = true; wait = 0; } });
   stage.addEventListener("pointerleave", function (e) { if (e.pointerType === "mouse") hover = false; });
 
   /* finger: touching holds it, dragging moves it by hand, lifting lets it glide on */
-  var sx = 0, sy = 0, sp = 0, axis = null;
+  var sx = 0, sy = 0, sp = 0, axis = null, tStart = 0;
   stage.addEventListener("touchstart", function (e) {
-    held = true; axis = null; dragging = false;
-    sx = e.touches[0].clientX; sy = e.touches[0].clientY; sp = target !== null ? target : pos; target = null; pos = sp;
+    held = true; axis = null; dragging = false; tStart = Date.now();
+    sx = e.touches[0].clientX; sy = e.touches[0].clientY; sp = pos; target = null; tw = null; wait = 0;
   }, { passive: true });
   stage.addEventListener("touchmove", function (e) {
     var dx = e.touches[0].clientX - sx, dy = e.touches[0].clientY - sy;
@@ -141,8 +148,10 @@
     render();
   }, { passive: true });
   function release() {
-    held = false;
-    if (dragging) { dragging = false; swallowClick = true; target = Math.round(pos); setTimeout(function () { swallowClick = false; }, 400); }
+    held = false; wait = 0;
+    /* a long press only holds the slider; it must not open the details on lift */
+    if (!dragging && Date.now() - tStart > 450) { swallowClick = true; setTimeout(function () { swallowClick = false; }, 400); }
+    if (dragging) { dragging = false; swallowClick = true; glide(Math.round(pos), 500); setTimeout(function () { swallowClick = false; }, 400); }
   }
   stage.addEventListener("touchend", release, { passive: true });
   stage.addEventListener("touchcancel", release, { passive: true });
