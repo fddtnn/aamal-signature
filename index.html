@@ -11,8 +11,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@300;400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=14">
-  <link rel="stylesheet" href="chat.css?v=14">
+  <link rel="stylesheet" href="style.css?v=15">
+  <link rel="stylesheet" href="chat.css?v=15">
 </head>
 <body>
   <span hidden data-ar-title="أعمال العرب | مفتاح مساحتك" data-en-title="Aamal Al Arab | The key to your space"></span>
@@ -141,61 +141,102 @@
           </div>
           <p class="trk__lead" data-up><span data-l="ar">ستة أنظمة نركّبها حسب نافذتك وطريقة استخدامك، وكل نظام يشتغل يدوي أو بالسلسلة أو كهربائي.</span><span data-l="en">Six systems we fit to your window and the way you live, each available manual, chain-operated or motorized.</span></p>
         </div>
-        <div class="trk__grid">
-          <article class="tcard" data-up>
-            <div class="tcard__img"><img src="assets/tracks/american-s.jpg" srcset="assets/tracks/american-s.jpg 640w, assets/tracks/american.jpg 1152w" sizes="(max-width: 600px) 82vw, (max-width: 960px) 46vw, 31vw" alt="" loading="lazy" data-ar-alt="الأمريكي العادي" data-en-alt="American Track"><span class="tcard__no">01</span></div>
-            <div class="tcard__body">
-              <h3 class="serif"><span data-l="ar">الأمريكي العادي</span><span data-l="en">American Track</span></h3>
-              <span class="tcard__en caps" data-l="ar" dir="ltr">American Track</span>
-              <p><span data-l="ar">سكة ألمنيوم بعربات انزلاق وخطاطيف، للستائر بالكسرات الأمريكية والقلم.</span><span data-l="en">An aluminium track with gliders and hooks, for pinch-pleat and pencil-pleat curtains.</span></p>
-              <div class="tcard__ops"><small class="caps"><span data-l="ar">طرق التشغيل</span><span data-l="en">Operation</span></small><ul><li><svg aria-hidden="true"><use href="#op-hand"/></svg><span data-l="ar">يدوي</span><span data-l="en">Manual</span></li><li><svg aria-hidden="true"><use href="#op-chain"/></svg><span data-l="ar">بالسلسلة / الحبل</span><span data-l="en">Corded / Chain</span></li><li><svg aria-hidden="true"><use href="#op-motor"/></svg><span data-l="ar">كهربائي / سمارت هوم</span><span data-l="en">Motorized</span></li></ul></div>
+        <div class="tflow" data-up>
+          <div class="tflow__stage" aria-roledescription="carousel" data-ar-aria="سكك الستائر" data-en-aria="Curtain tracks">
+            <div class="tflow__track">
+            <article class="tcard">
+              <button class="tcard__face" type="button" aria-expanded="false" aria-controls="tdet-american">
+                <img src="assets/tracks/american-s.jpg" srcset="assets/tracks/american-s.jpg 640w, assets/tracks/american.jpg 1152w" sizes="(max-width: 720px) 84vw, 600px" alt="" loading="lazy" data-ar-alt="الأمريكي العادي" data-en-alt="American Track">
+                <span class="tcard__no">01</span>
+                <span class="tcard__cap"><b class="serif"><span data-l="ar">الأمريكي العادي</span><span data-l="en">American Track</span></b><small dir="ltr">American Track</small></span>
+                <span class="tcard__hint" aria-hidden="true"><span data-l="ar">التفاصيل</span><span data-l="en">Details</span><i></i></span>
+              </button>
+              <div class="tcard__det" id="tdet-american" role="region" data-ar-aria="تفاصيل الأمريكي العادي" data-en-aria="American Track details">
+                <div class="tcard__det-in">
+                  <p><span data-l="ar">سكة ألمنيوم بعربات انزلاق وخطاطيف، للستائر بالكسرات الأمريكية والقلم.</span><span data-l="en">An aluminium track with gliders and hooks, for pinch-pleat and pencil-pleat curtains.</span></p>
+                  <div class="tcard__ops"><small class="caps"><span data-l="ar">طرق التشغيل</span><span data-l="en">Operation</span></small><ul><li><svg aria-hidden="true"><use href="#op-hand"/></svg><span data-l="ar">يدوي</span><span data-l="en">Manual</span></li><li><svg aria-hidden="true"><use href="#op-chain"/></svg><span data-l="ar">بالسلسلة / الحبل</span><span data-l="en">Corded / Chain</span></li><li><svg aria-hidden="true"><use href="#op-motor"/></svg><span data-l="ar">كهربائي / سمارت هوم</span><span data-l="en">Motorized</span></li></ul></div>
+                </div>
+              </div>
+            </article>
+            <article class="tcard">
+              <button class="tcard__face" type="button" aria-expanded="false" aria-controls="tdet-wave">
+                <img src="assets/tracks/wave-s.jpg" srcset="assets/tracks/wave-s.jpg 640w, assets/tracks/wave.jpg 1152w" sizes="(max-width: 720px) 84vw, 600px" alt="" loading="lazy" data-ar-alt="الأمريكي ويف" data-en-alt="Wave Track">
+                <span class="tcard__no">02</span>
+                <span class="tcard__cap"><b class="serif"><span data-l="ar">الأمريكي ويف</span><span data-l="en">Wave Track</span></b><small dir="ltr">Wave Track</small></span>
+                <span class="tcard__hint" aria-hidden="true"><span data-l="ar">التفاصيل</span><span data-l="en">Details</span><i></i></span>
+              </button>
+              <div class="tcard__det" id="tdet-wave" role="region" data-ar-aria="تفاصيل الأمريكي ويف" data-en-aria="Wave Track details">
+                <div class="tcard__det-in">
+                  <p><span data-l="ar">تموّجات منتظمة على شكل S بشريط ويف وعربات خاصة، بمظهر ناعم وعصري.</span><span data-l="en">Even S-shaped waves set by wave tape and dedicated gliders, for a soft, modern drape.</span></p>
+                  <div class="tcard__ops"><small class="caps"><span data-l="ar">طرق التشغيل</span><span data-l="en">Operation</span></small><ul><li><svg aria-hidden="true"><use href="#op-hand"/></svg><span data-l="ar">يدوي</span><span data-l="en">Manual</span></li><li><svg aria-hidden="true"><use href="#op-chain"/></svg><span data-l="ar">بالسلسلة / الحبل</span><span data-l="en">Corded / Chain</span></li><li><svg aria-hidden="true"><use href="#op-motor"/></svg><span data-l="ar">كهربائي / سمارت هوم</span><span data-l="en">Motorized</span></li></ul></div>
+                </div>
+              </div>
+            </article>
+            <article class="tcard">
+              <button class="tcard__face" type="button" aria-expanded="false" aria-controls="tdet-roman">
+                <img src="assets/tracks/roman-s.jpg" srcset="assets/tracks/roman-s.jpg 640w, assets/tracks/roman.jpg 1152w" sizes="(max-width: 720px) 84vw, 600px" alt="" loading="lazy" data-ar-alt="الروماني" data-en-alt="Roman Blind">
+                <span class="tcard__no">03</span>
+                <span class="tcard__cap"><b class="serif"><span data-l="ar">الروماني</span><span data-l="en">Roman Blind</span></b><small dir="ltr">Roman Blind</small></span>
+                <span class="tcard__hint" aria-hidden="true"><span data-l="ar">التفاصيل</span><span data-l="en">Details</span><i></i></span>
+              </button>
+              <div class="tcard__det" id="tdet-roman" role="region" data-ar-aria="تفاصيل الروماني" data-en-aria="Roman Blind details">
+                <div class="tcard__det-in">
+                  <p><span data-l="ar">ستارة قماش تنطوي لأعلى على طيّات مرتبة من سكة رأس خاصة.</span><span data-l="en">A fabric blind that folds up in neat tiers from a dedicated headrail.</span></p>
+                  <div class="tcard__ops"><small class="caps"><span data-l="ar">طرق التشغيل</span><span data-l="en">Operation</span></small><ul><li><svg aria-hidden="true"><use href="#op-hand"/></svg><span data-l="ar">يدوي</span><span data-l="en">Manual</span></li><li><svg aria-hidden="true"><use href="#op-chain"/></svg><span data-l="ar">بالسلسلة / الحبل</span><span data-l="en">Corded / Chain</span></li><li><svg aria-hidden="true"><use href="#op-motor"/></svg><span data-l="ar">كهربائي / سمارت هوم</span><span data-l="en">Motorized</span></li></ul></div>
+                </div>
+              </div>
+            </article>
+            <article class="tcard">
+              <button class="tcard__face" type="button" aria-expanded="false" aria-controls="tdet-blackout">
+                <img src="assets/tracks/blackout-s.jpg" srcset="assets/tracks/blackout-s.jpg 640w, assets/tracks/blackout.jpg 1152w" sizes="(max-width: 720px) 84vw, 600px" alt="" loading="lazy" data-ar-alt="الرول بلاك أوت" data-en-alt="Blackout Roller">
+                <span class="tcard__no">04</span>
+                <span class="tcard__cap"><b class="serif"><span data-l="ar">الرول بلاك أوت</span><span data-l="en">Blackout Roller</span></b><small dir="ltr">Blackout Roller</small></span>
+                <span class="tcard__hint" aria-hidden="true"><span data-l="ar">التفاصيل</span><span data-l="en">Details</span><i></i></span>
+              </button>
+              <div class="tcard__det" id="tdet-blackout" role="region" data-ar-aria="تفاصيل الرول بلاك أوت" data-en-aria="Blackout Roller details">
+                <div class="tcard__det-in">
+                  <p><span data-l="ar">قماش معتم يعزل الضوء بالكامل، مثالي لغرف النوم.</span><span data-l="en">A fully light-blocking fabric, ideal for bedrooms.</span></p>
+                  <div class="tcard__ops"><small class="caps"><span data-l="ar">طرق التشغيل</span><span data-l="en">Operation</span></small><ul><li><svg aria-hidden="true"><use href="#op-hand"/></svg><span data-l="ar">يدوي</span><span data-l="en">Manual</span></li><li><svg aria-hidden="true"><use href="#op-chain"/></svg><span data-l="ar">بالسلسلة / الحبل</span><span data-l="en">Corded / Chain</span></li><li><svg aria-hidden="true"><use href="#op-motor"/></svg><span data-l="ar">كهربائي / سمارت هوم</span><span data-l="en">Motorized</span></li></ul></div>
+                </div>
+              </div>
+            </article>
+            <article class="tcard">
+              <button class="tcard__face" type="button" aria-expanded="false" aria-controls="tdet-sunscreen">
+                <img src="assets/tracks/sunscreen-s.jpg" srcset="assets/tracks/sunscreen-s.jpg 640w, assets/tracks/sunscreen.jpg 1152w" sizes="(max-width: 720px) 84vw, 600px" alt="" loading="lazy" data-ar-alt="الرول سن سكرين" data-en-alt="Sunscreen Roller">
+                <span class="tcard__no">05</span>
+                <span class="tcard__cap"><b class="serif"><span data-l="ar">الرول سن سكرين</span><span data-l="en">Sunscreen Roller</span></b><small dir="ltr">Sunscreen Roller</small></span>
+                <span class="tcard__hint" aria-hidden="true"><span data-l="ar">التفاصيل</span><span data-l="en">Details</span><i></i></span>
+              </button>
+              <div class="tcard__det" id="tdet-sunscreen" role="region" data-ar-aria="تفاصيل الرول سن سكرين" data-en-aria="Sunscreen Roller details">
+                <div class="tcard__det-in">
+                  <p><span data-l="ar">قماش شبكي يخفف أشعة الشمس والحرارة ويبقي الإطلالة واضحة.</span><span data-l="en">A mesh fabric that softens sun and heat while keeping the view.</span></p>
+                  <div class="tcard__ops"><small class="caps"><span data-l="ar">طرق التشغيل</span><span data-l="en">Operation</span></small><ul><li><svg aria-hidden="true"><use href="#op-hand"/></svg><span data-l="ar">يدوي</span><span data-l="en">Manual</span></li><li><svg aria-hidden="true"><use href="#op-chain"/></svg><span data-l="ar">بالسلسلة / الحبل</span><span data-l="en">Corded / Chain</span></li><li><svg aria-hidden="true"><use href="#op-motor"/></svg><span data-l="ar">كهربائي / سمارت هوم</span><span data-l="en">Motorized</span></li></ul></div>
+                </div>
+              </div>
+            </article>
+            <article class="tcard">
+              <button class="tcard__face" type="button" aria-expanded="false" aria-controls="tdet-curved">
+                <img src="assets/tracks/curved-s.jpg" srcset="assets/tracks/curved-s.jpg 640w, assets/tracks/curved.jpg 1152w" sizes="(max-width: 720px) 84vw, 600px" alt="" loading="lazy" data-ar-alt="السكك المنحنية" data-en-alt="Flexible / Curved Track">
+                <span class="tcard__no">06</span>
+                <span class="tcard__cap"><b class="serif"><span data-l="ar">السكك المنحنية</span><span data-l="en">Flexible / Curved Track</span></b><small dir="ltr">Flexible / Curved Track</small></span>
+                <span class="tcard__hint" aria-hidden="true"><span data-l="ar">التفاصيل</span><span data-l="en">Details</span><i></i></span>
+              </button>
+              <div class="tcard__det" id="tdet-curved" role="region" data-ar-aria="تفاصيل السكك المنحنية" data-en-aria="Flexible / Curved Track details">
+                <div class="tcard__det-in">
+                  <p><span data-l="ar">سكة مرنة تنثني حسب التصميم، للنوافذ المنحنية والزوايا.</span><span data-l="en">A flexible track bent to your design, for curved windows and corners.</span></p>
+                  <div class="tcard__ops"><small class="caps"><span data-l="ar">طرق التشغيل</span><span data-l="en">Operation</span></small><ul><li><svg aria-hidden="true"><use href="#op-hand"/></svg><span data-l="ar">يدوي</span><span data-l="en">Manual</span></li><li><svg aria-hidden="true"><use href="#op-chain"/></svg><span data-l="ar">بالسلسلة / الحبل</span><span data-l="en">Corded / Chain</span></li><li><svg aria-hidden="true"><use href="#op-motor"/></svg><span data-l="ar">كهربائي / سمارت هوم</span><span data-l="en">Motorized</span></li></ul></div>
+                </div>
+              </div>
+            </article>
             </div>
-          </article>
-          <article class="tcard" data-up>
-            <div class="tcard__img"><img src="assets/tracks/wave-s.jpg" srcset="assets/tracks/wave-s.jpg 640w, assets/tracks/wave.jpg 1152w" sizes="(max-width: 600px) 82vw, (max-width: 960px) 46vw, 31vw" alt="" loading="lazy" data-ar-alt="الأمريكي ويف" data-en-alt="Wave Track"><span class="tcard__no">02</span></div>
-            <div class="tcard__body">
-              <h3 class="serif"><span data-l="ar">الأمريكي ويف</span><span data-l="en">Wave Track</span></h3>
-              <span class="tcard__en caps" data-l="ar" dir="ltr">Wave Track</span>
-              <p><span data-l="ar">تموّجات منتظمة على شكل S بشريط ويف وعربات خاصة، بمظهر ناعم وعصري.</span><span data-l="en">Even S-shaped waves set by wave tape and dedicated gliders, for a soft, modern drape.</span></p>
-              <div class="tcard__ops"><small class="caps"><span data-l="ar">طرق التشغيل</span><span data-l="en">Operation</span></small><ul><li><svg aria-hidden="true"><use href="#op-hand"/></svg><span data-l="ar">يدوي</span><span data-l="en">Manual</span></li><li><svg aria-hidden="true"><use href="#op-chain"/></svg><span data-l="ar">بالسلسلة / الحبل</span><span data-l="en">Corded / Chain</span></li><li><svg aria-hidden="true"><use href="#op-motor"/></svg><span data-l="ar">كهربائي / سمارت هوم</span><span data-l="en">Motorized</span></li></ul></div>
-            </div>
-          </article>
-          <article class="tcard" data-up>
-            <div class="tcard__img"><img src="assets/tracks/roman-s.jpg" srcset="assets/tracks/roman-s.jpg 640w, assets/tracks/roman.jpg 1152w" sizes="(max-width: 600px) 82vw, (max-width: 960px) 46vw, 31vw" alt="" loading="lazy" data-ar-alt="الروماني" data-en-alt="Roman Blind"><span class="tcard__no">03</span></div>
-            <div class="tcard__body">
-              <h3 class="serif"><span data-l="ar">الروماني</span><span data-l="en">Roman Blind</span></h3>
-              <span class="tcard__en caps" data-l="ar" dir="ltr">Roman Blind</span>
-              <p><span data-l="ar">ستارة قماش تنطوي لأعلى على طيّات مرتبة من سكة رأس خاصة.</span><span data-l="en">A fabric blind that folds up in neat tiers from a dedicated headrail.</span></p>
-              <div class="tcard__ops"><small class="caps"><span data-l="ar">طرق التشغيل</span><span data-l="en">Operation</span></small><ul><li><svg aria-hidden="true"><use href="#op-hand"/></svg><span data-l="ar">يدوي</span><span data-l="en">Manual</span></li><li><svg aria-hidden="true"><use href="#op-chain"/></svg><span data-l="ar">بالسلسلة / الحبل</span><span data-l="en">Corded / Chain</span></li><li><svg aria-hidden="true"><use href="#op-motor"/></svg><span data-l="ar">كهربائي / سمارت هوم</span><span data-l="en">Motorized</span></li></ul></div>
-            </div>
-          </article>
-          <article class="tcard" data-up>
-            <div class="tcard__img"><img src="assets/tracks/blackout-s.jpg" srcset="assets/tracks/blackout-s.jpg 640w, assets/tracks/blackout.jpg 1152w" sizes="(max-width: 600px) 82vw, (max-width: 960px) 46vw, 31vw" alt="" loading="lazy" data-ar-alt="الرول بلاك أوت" data-en-alt="Blackout Roller"><span class="tcard__no">04</span></div>
-            <div class="tcard__body">
-              <h3 class="serif"><span data-l="ar">الرول بلاك أوت</span><span data-l="en">Blackout Roller</span></h3>
-              <span class="tcard__en caps" data-l="ar" dir="ltr">Blackout Roller</span>
-              <p><span data-l="ar">قماش معتم يعزل الضوء بالكامل، مثالي لغرف النوم.</span><span data-l="en">A fully light-blocking fabric, ideal for bedrooms.</span></p>
-              <div class="tcard__ops"><small class="caps"><span data-l="ar">طرق التشغيل</span><span data-l="en">Operation</span></small><ul><li><svg aria-hidden="true"><use href="#op-hand"/></svg><span data-l="ar">يدوي</span><span data-l="en">Manual</span></li><li><svg aria-hidden="true"><use href="#op-chain"/></svg><span data-l="ar">بالسلسلة / الحبل</span><span data-l="en">Corded / Chain</span></li><li><svg aria-hidden="true"><use href="#op-motor"/></svg><span data-l="ar">كهربائي / سمارت هوم</span><span data-l="en">Motorized</span></li></ul></div>
-            </div>
-          </article>
-          <article class="tcard" data-up>
-            <div class="tcard__img"><img src="assets/tracks/sunscreen-s.jpg" srcset="assets/tracks/sunscreen-s.jpg 640w, assets/tracks/sunscreen.jpg 1152w" sizes="(max-width: 600px) 82vw, (max-width: 960px) 46vw, 31vw" alt="" loading="lazy" data-ar-alt="الرول سن سكرين" data-en-alt="Sunscreen Roller"><span class="tcard__no">05</span></div>
-            <div class="tcard__body">
-              <h3 class="serif"><span data-l="ar">الرول سن سكرين</span><span data-l="en">Sunscreen Roller</span></h3>
-              <span class="tcard__en caps" data-l="ar" dir="ltr">Sunscreen Roller</span>
-              <p><span data-l="ar">قماش شبكي يخفف أشعة الشمس والحرارة ويبقي الإطلالة واضحة.</span><span data-l="en">A mesh fabric that softens sun and heat while keeping the view.</span></p>
-              <div class="tcard__ops"><small class="caps"><span data-l="ar">طرق التشغيل</span><span data-l="en">Operation</span></small><ul><li><svg aria-hidden="true"><use href="#op-hand"/></svg><span data-l="ar">يدوي</span><span data-l="en">Manual</span></li><li><svg aria-hidden="true"><use href="#op-chain"/></svg><span data-l="ar">بالسلسلة / الحبل</span><span data-l="en">Corded / Chain</span></li><li><svg aria-hidden="true"><use href="#op-motor"/></svg><span data-l="ar">كهربائي / سمارت هوم</span><span data-l="en">Motorized</span></li></ul></div>
-            </div>
-          </article>
-          <article class="tcard" data-up>
-            <div class="tcard__img"><img src="assets/tracks/curved-s.jpg" srcset="assets/tracks/curved-s.jpg 640w, assets/tracks/curved.jpg 1152w" sizes="(max-width: 600px) 82vw, (max-width: 960px) 46vw, 31vw" alt="" loading="lazy" data-ar-alt="السكك المنحنية" data-en-alt="Flexible / Curved Track"><span class="tcard__no">06</span></div>
-            <div class="tcard__body">
-              <h3 class="serif"><span data-l="ar">السكك المنحنية</span><span data-l="en">Flexible / Curved Track</span></h3>
-              <span class="tcard__en caps" data-l="ar" dir="ltr">Flexible / Curved Track</span>
-              <p><span data-l="ar">سكة مرنة تنثني حسب التصميم، للنوافذ المنحنية والزوايا.</span><span data-l="en">A flexible track bent to your design, for curved windows and corners.</span></p>
-              <div class="tcard__ops"><small class="caps"><span data-l="ar">طرق التشغيل</span><span data-l="en">Operation</span></small><ul><li><svg aria-hidden="true"><use href="#op-hand"/></svg><span data-l="ar">يدوي</span><span data-l="en">Manual</span></li><li><svg aria-hidden="true"><use href="#op-chain"/></svg><span data-l="ar">بالسلسلة / الحبل</span><span data-l="en">Corded / Chain</span></li><li><svg aria-hidden="true"><use href="#op-motor"/></svg><span data-l="ar">كهربائي / سمارت هوم</span><span data-l="en">Motorized</span></li></ul></div>
-            </div>
-          </article>
+            <button class="tflow__nav tflow__prev" type="button" data-ar-aria="السابق" data-en-aria="Previous"><svg aria-hidden="true"><use href="#arw"/></svg></button>
+            <button class="tflow__nav tflow__next" type="button" data-ar-aria="التالي" data-en-aria="Next"><svg aria-hidden="true"><use href="#arw"/></svg></button>
+          </div>
+          <div class="tflow__bar">
+            <span class="tflow__count"><b>01</b> / 06</span>
+            <div class="tflow__dots"><button type="button" data-i="0" data-ar-aria="النظام 1" data-en-aria="System 1"></button><button type="button" data-i="1" data-ar-aria="النظام 2" data-en-aria="System 2"></button><button type="button" data-i="2" data-ar-aria="النظام 3" data-en-aria="System 3"></button><button type="button" data-i="3" data-ar-aria="النظام 4" data-en-aria="System 4"></button><button type="button" data-i="4" data-ar-aria="النظام 5" data-en-aria="System 5"></button><button type="button" data-i="5" data-ar-aria="النظام 6" data-en-aria="System 6"></button></div>
+            <span class="tflow__tip caps"><span data-l="ar">اضغط على الصورة للتفاصيل</span><span data-l="en">Tap a photo for details</span></span>
+          </div>
         </div>
         <div class="trk__ops">
           <div class="trk__ops-head" data-up>
@@ -341,8 +382,9 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-  <script src="app.js?v=14" defer></script>
-  <script src="projects.js?v=14" defer></script>
-  <script src="chat.js?v=14" defer></script>
+  <script src="app.js?v=15" defer></script>
+  <script src="projects.js?v=15" defer></script>
+  <script src="chat.js?v=15" defer></script>
+  <script src="tracks.js?v=15" defer></script>
 </body>
 </html>
