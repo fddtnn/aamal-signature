@@ -13,7 +13,7 @@
   var countEl = flow.querySelector(".tflow__count b");
   var n = cards.length;
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var MS_PER_CARD = 3600;             // calm glide: one card every ~3.6 s, never stopping
+  var MS_PER_CARD = 4800;             // calm glide: one card every ~4.8 s, never stopping
   var pos = 0, target = null, cur = -1;
   var hover = false, held = false, open = false, inView = false, dragging = false;
   var rtl = function () { return root.dir === "rtl"; };
