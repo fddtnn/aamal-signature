@@ -570,3 +570,6 @@ html[data-theme="dark"] .chat__form input { background: rgba(235, 228, 213, 0.06
 html[data-theme="dark"] .chat__form button { background: var(--persimmon); color: #fff; }
 html[data-theme="dark"] .chat__close:hover { background: rgba(235, 228, 213, 0.08); }
 html[data-theme="dark"] .chat__head, html[data-theme="dark"] .chat__form { border-color: rgba(235, 228, 213, 0.1); }
+/* Arabic-Indic digits in the contact rows: Amiri draws ٠ and ٥ clearly (Plex turns ٠ into a dash) */
+.contact__rows .num { font-family: "Amiri", "Times New Roman", serif; font-size: 1.22em; letter-spacing: 0.03em; line-height: 1.5; }
+.contact__rows .sep { display: inline-block; width: 1px; height: 0.95em; margin-inline: 12px; vertical-align: -0.1em; background: var(--cream-t); opacity: 0.6; }
