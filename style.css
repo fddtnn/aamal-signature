@@ -575,7 +575,9 @@ html[data-theme="dark"] .chat__head, html[data-theme="dark"] .chat__form { borde
 .contact__rows .sep { display: inline-block; width: 1px; height: 0.95em; margin-inline: 12px; vertical-align: -0.1em; background: var(--cream-t); opacity: 0.6; }
 /* ===== gallery: moving columns ===== */
 .gal__grid.is-cols { display: flex; align-items: flex-start; gap: clamp(10px, 1.4vw, 20px); grid-template-columns: none; grid-auto-rows: auto; padding-block: clamp(30px, 6vw, 80px); overflow: visible; }
-.gal__grid.is-cols .gcol { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: clamp(10px, 1.4vw, 20px); will-change: transform; }
+.gal__grid.is-cols { justify-content: center; --gg: clamp(10px, 1.4vw, 20px); }
+.gal__grid.is-cols .gcol[hidden] { display: none; }
+.gal__grid.is-cols .gcol { flex: 0 1 calc((100% - (var(--gc, 3) - 1) * var(--gg)) / var(--gc, 3)); min-width: 0; display: flex; flex-direction: column; gap: clamp(10px, 1.4vw, 20px); will-change: transform; }
 .gal__grid.is-cols .gitem { grid-row: auto; grid-column: auto; display: block; width: 100%; aspect-ratio: 4 / 5; }
 .gal__grid.is-cols .gitem--big { aspect-ratio: 4 / 5.6; }
 .gal__grid.is-cols .gitem--wide img { object-position: 50% 50%; }

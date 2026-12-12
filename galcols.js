@@ -36,6 +36,9 @@
       cols[k].appendChild(g); hs[k] += tall(g) + 0.06;
     });
     items.forEach(function (g) { if (!shown(g)) cols[n - 1].appendChild(g); });
+    // a filter with fewer photos than columns: hide the empty columns and centre the rest
+    cols.forEach(function (c) { c.hidden = !Array.prototype.some.call(c.children, shown); });
+    grid.style.setProperty("--gc", n);
     frame();
   }
 
