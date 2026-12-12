@@ -395,7 +395,7 @@ html[dir="rtl"] .lb__next svg { transform: scaleX(-1); }
 /* sheer curtain inside the keyhole (replaces the reeded-glass blur) */
 .kh__curtain { position: absolute; width: var(--ks); height: calc(var(--ks) * 1.6); left: calc((100% - var(--ks)) * 0.5); top: calc((100% - var(--ks) * 1.6) * 0.42); overflow: hidden; }
 .kh__curtain i { position: absolute; top: -1%; height: 102%; width: 50.5%; will-change: transform; box-shadow: 0 0 16px rgba(0, 0, 0, 0.12); }
-.kh__curtain i::before { content: ""; position: absolute; inset: 0; background: url("assets/img/drape.webp") left top / 198% 100% no-repeat; }
+.kh__curtain i::before { content: ""; position: absolute; inset: 0; background: url("assets/img/drape.webp?v=5") left top / 198% 100% no-repeat; }
 .kh__curtain i:nth-of-type(1) { left: 0; transform-origin: left center; }
 .kh__curtain i:nth-of-type(2) { right: 0; transform-origin: right center; }
 .kh__curtain i:nth-of-type(2)::before { background-position: right top; }
