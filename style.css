@@ -72,7 +72,7 @@ html[dir="rtl"] .btn svg { transform: scaleX(-1); }
 .kh { position: relative; height: 260vh; }
 .kh__stick { position: sticky; top: 0; height: 100svh; overflow: hidden; background: radial-gradient(70% 60% at 50% 45%, var(--green-3), var(--green) 70%); }
 .kh__mask {
-  position: absolute; inset: 0; --ks: min(30vh, 210px);
+  position: absolute; inset: 0; --ks: min(36vh, 252px);
   -webkit-mask-image: var(--keyhole); mask-image: var(--keyhole);
   -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
   -webkit-mask-position: 50% 42%; mask-position: 50% 42%;
@@ -584,3 +584,10 @@ html[data-theme="dark"] .chat__head, html[data-theme="dark"] .chat__form { borde
 .gal__grid.is-cols .gitem--wide { aspect-ratio: 4 / 3.2; }
 .gal__grid.is-cols .gitem.is-out, .gal.is-collapsed[data-f="all"] .gal__grid.is-cols .gitem.is-extra { display: none; }
 .gal { overflow: hidden; }
+
+/* keyhole v5: one photo (armchair + blue curtain) fills the keyhole, no rod; its two halves slide apart */
+.kh__rod { display: none; }
+.kh__curtain i { top: 0; height: 100%; width: 50%; box-shadow: none; }
+.kh__curtain i::before { top: 0; box-shadow: none; background: url("assets/img/kh-chair.webp?v=4") left top / 200% 100% no-repeat; }
+.kh__curtain i:nth-of-type(2)::before { background-position: right top; }
+.kh__curtain i::after { display: none; }

@@ -85,7 +85,8 @@
   kt.to(".kh__brand, .kh__hint", { opacity: 0, y: -20, duration: 0.12, ease: "none" }, 0)
     .fromTo(mask, { "--ks": startSize() + "px" }, { "--ks": Math.max(window.innerWidth, window.innerHeight) * 7 + "px", duration: 0.7, ease: "power2.in" }, 0.05)
     // the sheer curtain draws open to both sides, then fades as the view opens
-    .to(".kh__curtain i", { scaleX: 0.24, duration: 0.32, ease: "power2.inOut" }, 0)
+    .to(".kh__curtain i:nth-of-type(1)", { xPercent: -100, duration: 0.34, ease: "power2.inOut" }, 0)
+    .to(".kh__curtain i:nth-of-type(2)", { xPercent: 100, duration: 0.34, ease: "power2.inOut" }, 0)
     .to(".kh__curtain", { opacity: 0, duration: 0.25, ease: "none" }, 0.42)
     .to(".kh__full", { opacity: 1, duration: 0.15, ease: "none" }, 0.62)
     .to(".kh__shade", { opacity: 1, duration: 0.2, ease: "none" }, 0.7)
