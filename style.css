@@ -573,3 +573,12 @@ html[data-theme="dark"] .chat__head, html[data-theme="dark"] .chat__form { borde
 /* Arabic-Indic digits in the contact rows: Amiri draws ٠ and ٥ clearly (Plex turns ٠ into a dash) */
 .contact__rows .num { font-family: "Amiri", "Times New Roman", serif; font-size: 1.22em; letter-spacing: 0.03em; line-height: 1.5; }
 .contact__rows .sep { display: inline-block; width: 1px; height: 0.95em; margin-inline: 12px; vertical-align: -0.1em; background: var(--cream-t); opacity: 0.6; }
+/* ===== gallery: moving columns ===== */
+.gal__grid.is-cols { display: flex; align-items: flex-start; gap: clamp(10px, 1.4vw, 20px); grid-template-columns: none; grid-auto-rows: auto; padding-block: clamp(30px, 6vw, 80px); overflow: visible; }
+.gal__grid.is-cols .gcol { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: clamp(10px, 1.4vw, 20px); will-change: transform; }
+.gal__grid.is-cols .gitem { grid-row: auto; grid-column: auto; display: block; width: 100%; aspect-ratio: 4 / 5; }
+.gal__grid.is-cols .gitem--big { aspect-ratio: 4 / 5.6; }
+.gal__grid.is-cols .gitem--wide img { object-position: 50% 50%; }
+.gal__grid.is-cols .gitem--wide { aspect-ratio: 4 / 3.2; }
+.gal__grid.is-cols .gitem.is-out, .gal.is-collapsed[data-f="all"] .gal__grid.is-cols .gitem.is-extra { display: none; }
+.gal { overflow: hidden; }
