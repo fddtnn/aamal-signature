@@ -47,7 +47,7 @@
     var f = form.elements;
     var rows = ar
       ? ["السلام عليكم، طلب استشارة من موقع أعمال العرب:", "", "الاسم: " + f.name.value.trim(), "الجوال: " + f.phone.value.trim(), "", "المشروع:", f.message.value.trim()]
-      : ["Hello, a consultation request from the Aamal Al Arab website:", "", "Name: " + f.name.value.trim(), "Mobile: " + f.phone.value.trim(), "", "Project:", f.message.value.trim()];
+      : ["Hello, a consultation request from the Arab Business website:", "", "Name: " + f.name.value.trim(), "Mobile: " + f.phone.value.trim(), "", "Project:", f.message.value.trim()];
     var url = "https://wa.me/" + WA + "?text=" + encodeURIComponent(rows.join("\n"));
     if (window.matchMedia("(pointer: coarse)").matches) location.href = url; else window.open(url, "_blank", "noopener");
     $(".ok", form).classList.add("is-on");

@@ -28,7 +28,7 @@
   var KB = [
     { id: "greet", k: ["مرحبا", "السلام", "هلا", "اهلا", "صباح", "مساء", "hi", "hello", "hey", "salam"],
       ar: "هلا والله! أنا مساعد أعمال العرب. أقدر أجاوبك عن خدماتنا، الاستشارات، الستائر والأثاث، الصيانة، والتواصل. وش حاب تعرف؟",
-      en: "Hello! I'm the Aamal Al Arab assistant. I can help with our services, consultations, curtains and furniture, care and contact details. What would you like to know?",
+      en: "Hello! I'm the Arab Business assistant. I can help with our services, consultations, curtains and furniture, care and contact details. What would you like to know?",
       chips: ["services", "consult", "price", "contact"] },
     { id: "services", k: ["خدمات", "خدماتكم", "وش تسوون", "تقدمون", "وش عندكم", "services", "offer", "what do you do"],
       ar: "نقدّم أربع خدمات تشتغل مع بعض:\n• التصميم الداخلي: مخططات ومقترحات مواد، بإشراف مهندسين متخصصين في أعمال الديكور.\n• تفصيل الأثاث والستائر على المقاس في مصانعنا.\n• الصيانة والعناية: تنجيد وتنظيف وإصلاح.\n• الاستشارات.\nجهة واحدة نهتم بأدق التفاصيل وخدمات ما بعد البيع.\nتقدر تطلب خدمة وحدة أو نتولى المشروع كامل.",
@@ -158,7 +158,7 @@
   panel.innerHTML =
     '<header class="chat__head">' +
       '<span class="chat__avatar"><img src="assets/brand/logo-mark-color.png" alt=""></span>' +
-      '<div><b><span data-l="ar">مساعد أعمال العرب</span><span data-l="en">Aamal Al Arab assistant</span></b>' +
+      '<div><b><span data-l="ar">مساعد أعمال العرب</span><span data-l="en">Arab Business assistant</span></b>' +
       '<small><i></i><span data-l="ar">يرد فوراً · فريقنا على الواتساب</span><span data-l="en">Instant answers · our team on WhatsApp</span></small></div>' +
       '<button class="chat__close" type="button" data-ar-aria="إغلاق المحادثة" data-en-aria="Close chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>' +
     "</header>" +
@@ -181,7 +181,7 @@
     var l = lang();
     panel.querySelectorAll("[data-ar-aria]").forEach(function (el) { el.setAttribute("aria-label", el.getAttribute("data-" + l + "-aria")); });
     input.placeholder = input.getAttribute("data-" + l + "-ph");
-    panel.setAttribute("aria-label", l === "ar" ? "مساعد أعمال العرب" : "Aamal Al Arab assistant");
+    panel.setAttribute("aria-label", l === "ar" ? "مساعد أعمال العرب" : "Arab Business assistant");
     launcher.setAttribute("aria-label", l === "ar" ? "افتح مساعد الأسئلة" : "Open the help assistant");
   }
   new MutationObserver(syncLangAttrs).observe(root, { attributes: true, attributeFilter: ["lang"] });
