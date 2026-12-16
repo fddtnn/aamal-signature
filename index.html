@@ -11,8 +11,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@300;400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=39">
-  <link rel="stylesheet" href="chat.css?v=39">
+  <link rel="stylesheet" href="style.css?v=41">
+  <link rel="stylesheet" href="chat.css?v=41">
 </head>
 <body>
   <span hidden data-ar-title="أعمال العرب | مفتاح مساحتك" data-en-title="Arab Business | The key to your space"></span>
@@ -29,7 +29,7 @@
     <div class="nav__tools caps">
       <button class="nav__theme" type="button" aria-pressed="false" data-ar-aria="الوضع الليلي" data-en-aria="Night mode"><svg class="i-moon" aria-hidden="true"><use href="#ic-moon"/></svg><svg class="i-sun" aria-hidden="true"><use href="#ic-sun"/></svg></button>
       <button class="nav__lang" type="button" data-ar-aria="Switch to English" data-en-aria="التحويل إلى العربية"><span data-l="ar">EN</span><span data-l="en">العربية</span></button>
-      <a class="btn" href="#contact"><span data-l="ar">تواصل</span><span data-l="en">Contact</span></a>
+      <a class="btn btn--fill nav__book" href="#contact" data-book><span data-l="ar"><span class="nb-l">احجز زيارة مجانية</span><span class="nb-s">احجز زيارة</span></span><span data-l="en"><span class="nb-l">Book a free visit</span><span class="nb-s">Book a visit</span></span></a>
     </div>
   </header>
 
@@ -43,10 +43,12 @@
         <div class="kh__brand">
           <span class="wordmark"><span class="the">THE</span><span class="name"><span data-l="ar">أعمال العرب</span><span data-l="en">ARAB BUSINESS</span></span><span class="est">EST · RIYADH</span></span>
           <p><span data-l="ar">مفتاح مساحتك: تصميم داخلي، أثاث وستائر على المقاس، وعناية بعد التسليم.</span><span data-l="en">The key to your space: interior design, made-to-measure furniture and curtains, and care after handover.</span></p>
+          <a class="btn btn--fill kh__cta" href="#contact" data-book><span data-l="ar">احجز زيارة تصميم مجانية</span><span data-l="en">Book a free design visit</span><svg aria-hidden="true"><use href="#arw"/></svg></a>
         </div>
         <div class="kh__after">
           <h1 class="serif h1" id="h-hero"><span data-l="ar">مساحات تُصنع لتبقى</span><span data-l="en">Spaces made to last</span></h1>
           <p><span data-l="ar">نصمّم ونفصّل ونعتني — جهة واحدة من المخطط إلى آخر لمسة، من مصانعنا.</span><span data-l="en">We design, make and care — one provider from floor plan to final touch, from our own factories.</span></p>
+          <a class="btn btn--fill kh__cta2" href="#contact" data-book><span data-l="ar">احجز زيارة تصميم مجانية</span><span data-l="en">Book a free design visit</span><svg aria-hidden="true"><use href="#arw"/></svg></a>
         </div>
         <div class="kh__hint caps"><span data-l="ar">مرّر للدخول</span><span data-l="en">Scroll to enter</span><i></i></div>
       </div>
@@ -116,6 +118,7 @@
         <div class="approach__head">
           <h2 class="serif h2" id="h-app" data-up><span data-l="ar">كيف نعمل</span><span data-l="en">How we work</span></h2>
           <span class="caps" data-up><span data-l="ar">أربع خطوات · جهة واحدة</span><span data-l="en">Four steps · one provider</span></span>
+          <div class="approach__cta" data-up><a class="btn btn--fill" href="#contact" data-book><span data-l="ar">احجز زيارة تصميم مجانية</span><span data-l="en">Book a free design visit</span><svg aria-hidden="true"><use href="#arw"/></svg></a></div>
           <div class="facts" data-up>
             <div><b data-count="4">4</b><span><span data-l="ar">خدمات</span><span data-l="en">services</span></span></div>
             <div><b>1</b><span><span data-l="ar">جهة لكل التفاصيل</span><span data-l="en">team for every detail</span></span></div>
@@ -123,7 +126,7 @@
         </div>
         <div class="tl">
           <span class="tl__fill"></span>
-          <div class="tl__item" data-up><div><span class="tl__num">01</span><h3><span data-l="ar">الاستشارة</span><span data-l="en">Consult</span></h3><p><span data-l="ar">نزورك، نسمعك، ونقيس المساحة. ونعطيك خطة وميزانية تقريبية.</span><span data-l="en">We visit, listen and measure, then give you a plan and a budget outline.</span></p></div><div class="tl__img"><img src="assets/img/svc-consult.jpg" alt="" loading="lazy"></div></div>
+          <div class="tl__item" data-up><div><span class="tl__num">01</span><h3><span data-l="ar">احجز زيارة مجانية</span><span data-l="en">Book a free visit</span></h3><p><span data-l="ar">تختار الموعد اللي يناسبك، ومصممنا يزورك ويسمعك ويقيس المساحة، ويعطيك خطة وميزانية تقريبية.</span><span data-l="en">You pick the time that suits you; our designer visits, listens and measures, then gives you a plan and a budget outline.</span></p></div><div class="tl__img"><img src="assets/img/svc-consult.jpg" alt="" loading="lazy"></div></div>
           <div class="tl__item" data-up><div><span class="tl__num">02</span><h3><span data-l="ar">التصميم</span><span data-l="en">Design</span></h3><p><span data-l="ar">مخططات وعينات أقمشة بين يديك.</span><span data-l="en">Plans and fabric samples in your hands.</span></p></div><div class="tl__img"><img src="assets/img/svc-design.jpg" alt="" loading="lazy"></div></div>
           <div class="tl__item" data-up><div><span class="tl__num">03</span><h3><span data-l="ar">التفصيل</span><span data-l="en">Make</span></h3><p><span data-l="ar">تُصنع القطع في مصانعنا بإشراف مهندسين متخصصين في أعمال الديكور.</span><span data-l="en">Pieces are made in our factories, supervised by engineers specialised in interior décor.</span></p></div><div class="tl__img"><img src="assets/img/about.jpg" alt="" loading="lazy"></div></div>
           <div class="tl__item" data-up><div><span class="tl__num">04</span><h3><span data-l="ar">التركيب وما بعد البيع</span><span data-l="en">Install &amp; after-sales</span></h3><p><span data-l="ar">تركيب وتوزيع الأثاث حسب التصاميم، ونهتم بخدمات ما بعد البيع.</span><span data-l="en">We install and place the furniture to the design, and look after you with after-sales service.</span></p></div><div class="tl__img"><img src="assets/img/svc-care.jpg" alt="" loading="lazy"></div></div>
@@ -132,6 +135,22 @@
     </section>
 
     <!-- TRACKS -->
+    <!-- WHY US -->
+    <section class="page page--stone why" id="why" aria-labelledby="h-why">
+      <div class="why__head">
+        <h2 class="serif h2" id="h-why" data-up><span data-l="ar">ليش أعمال العرب؟</span><span data-l="en">Why Arab Business?</span></h2>
+        <span class="caps" data-up><span data-l="ar">ست أسباب تخليك مرتاح من أول زيارة</span><span data-l="en">Six reasons to feel at ease from the first visit</span></span>
+      </div>
+      <div class="why__grid">
+          <article class="why__card" data-up><span class="why__n">01</span><h3><span data-l="ar">زيارة التصميم مجانية</span><span data-l="en">The design visit is free</span></h3><p><span data-l="ar">مصممنا يجيك لين بيتك، يشوف المساحة ويسمع وش تبي قبل أي خطوة.</span><span data-l="en">Our designer comes to your home, sees the space and hears what you want before anything else.</span></p></article>
+          <article class="why__card" data-up><span class="why__n">02</span><h3><span data-l="ar">جهة وحدة لكل شي</span><span data-l="en">One provider for everything</span></h3><p><span data-l="ar">من المخطط إلى آخر لمسة، ما تحتاج تنسّق بين أكثر من مقاول.</span><span data-l="en">From floor plan to final touch, with no juggling between contractors.</span></p></article>
+          <article class="why__card" data-up><span class="why__n">03</span><h3><span data-l="ar">من مصانعنا</span><span data-l="en">From our own factories</span></h3><p><span data-l="ar">الأثاث والستائر تتفصّل في مصانعنا بإشراف مهندسين متخصصين في الديكور.</span><span data-l="en">Furniture and curtains are made in our factories, supervised by décor engineers.</span></p></article>
+          <article class="why__card" data-up><span class="why__n">04</span><h3><span data-l="ar">العينات تجيك</span><span data-l="en">Samples come to you</span></h3><p><span data-l="ar">نجيب لك عينات الأقمشة والخامات لين البيت، وتختار وأنت مرتاح.</span><span data-l="en">We bring fabric and material samples to your home so you can choose at ease.</span></p></article>
+          <article class="why__card" data-up><span class="why__n">05</span><h3><span data-l="ar">على مقاس مساحتك</span><span data-l="en">Made to your measurements</span></h3><p><span data-l="ar">كل قطعة تتفصّل لمساحتك وذوقك، مو مقاسات جاهزة.</span><span data-l="en">Every piece is made for your space and taste, not off-the-shelf sizes.</span></p></article>
+          <article class="why__card" data-up><span class="why__n">06</span><h3><span data-l="ar">معك بعد التسليم</span><span data-l="en">With you after handover</span></h3><p><span data-l="ar">تركيب حسب التصميم، وخدمة ما بعد البيع والصيانة.</span><span data-l="en">Installation to the design, plus after-sales service and maintenance.</span></p></article>
+      </div>
+    </section>
+
     <section class="page page--stone trk" id="tracks" aria-labelledby="h-trk">
       <div class="trk__in">
         <div class="trk__head">
@@ -339,6 +358,15 @@
       <div class="gal__more"><button class="btn" type="button"><span data-l="ar">عرض كل الصور</span><span data-l="en">View all photos</span> <small>(33)</small></button></div>
     </section>
 
+    <!-- READY? -->
+    <section class="ready" aria-labelledby="h-ready">
+      <div class="ready__in">
+        <h2 class="serif h2" id="h-ready" data-up><span data-l="ar">جاهز تبدأ مساحتك؟</span><span data-l="en">Ready to start your space?</span></h2>
+        <p data-up><span data-l="ar">احجز الزيارة الآن، ومصممنا يجيك في الموعد اللي تختاره.</span><span data-l="en">Book the visit now and our designer comes at the time you choose.</span></p>
+        <div class="ready__btns" data-up><a class="btn ready__btn" href="#contact" data-book><span data-l="ar">احجز زيارة تصميم مجانية</span><span data-l="en">Book a free design visit</span><svg aria-hidden="true"><use href="#arw"/></svg></a><a class="btn ready__wa" href="https://wa.me/966596475546" target="_blank" rel="noopener"><span data-l="ar">أو كلّمنا واتساب</span><span data-l="en">Or message us on WhatsApp</span></a></div>
+      </div>
+    </section>
+
     <!-- LIGHTBOX -->
     <div class="lb" role="dialog" aria-modal="true" aria-label="Gallery" hidden>
       <button class="lb__close" type="button" data-ar-aria="إغلاق" data-en-aria="Close">×</button>
@@ -355,15 +383,28 @@
           <span class="wordmark" style="position:relative"><span class="the">THE</span><span class="name"><span data-l="ar">أعمال العرب</span><span data-l="en">ARAB BUSINESS</span></span><span class="est">EST · RIYADH</span></span>
         </div>
         <div>
-          <h2 class="serif h2" id="h-contact" data-up><span data-l="ar">لطلب التواصل</span><span data-l="en">Get in touch</span></h2>
-          <p class="muted" style="margin-top:12px" data-up><span data-l="ar">نسعد بتسجيل بياناتك للتواصل معنا.</span><span data-l="en">We'd be glad to have your details so we can get in touch.</span></p>
-          <form novalidate data-up>
+          <h2 class="serif h2" id="h-contact" data-up><span data-l="ar">احجز زيارة تصميم مجانية</span><span data-l="en">Book a free design visit</span></h2>
+          <p class="muted" style="margin-top:12px" data-up><span data-l="ar">اختر الموعد اللي يناسبك، ومصممنا يزورك ويقيس المساحة ويعطيك خطة وميزانية تقريبية.</span><span data-l="en">Pick a time that suits you; our designer visits, measures the space and gives you a plan and a budget outline.</span></p>
+          <div class="lead" data-up>
+          <form novalidate data-lead>
             <div><label class="caps" for="f-name"><span data-l="ar">الاسم</span><span data-l="en">Name</span></label><input id="f-name" name="name" required autocomplete="name"><span class="err" aria-live="polite"></span></div>
-            <div><label class="caps" for="f-phone"><span data-l="ar">الجوال</span><span data-l="en">Mobile</span></label><input id="f-phone" name="phone" type="tel" dir="ltr" required autocomplete="tel" placeholder="05X XXX XXXX"><span class="err" aria-live="polite"></span></div>
-            <div class="full"><label class="caps" for="f-msg"><span data-l="ar">مشروعك</span><span data-l="en">Your project</span></label><textarea id="f-msg" name="message" required></textarea><span class="err" aria-live="polite"></span></div>
-            <div class="full"><button class="btn btn--fill" type="submit"><span data-l="ar">للتواصل</span><span data-l="en">Get in touch</span><svg aria-hidden="true"><use href="#arw"/></svg></button></div>
-            <p class="ok" role="status"><span data-l="ar">فتحنا لك الواتساب برسالة فيها بياناتك — اضغط «إرسال» هناك.</span><span data-l="en">WhatsApp is open with your details — press send there.</span></p>
+            <div><label class="caps" for="f-phone"><span data-l="ar">الجوال</span><span data-l="en">Mobile</span></label><input id="f-phone" name="phone" type="tel" dir="ltr" required autocomplete="tel" inputmode="tel" placeholder="05X XXX XXXX"><span class="err" aria-live="polite"></span></div>
+            <div><label class="caps" for="f-service"><span data-l="ar">نوع الخدمة</span><span data-l="en">Service</span></label><select id="f-service" name="service" required><option value="" data-ar="اختر الخدمة" data-en="Choose a service">اختر الخدمة</option><option value="design" data-ar="تصميم داخلي" data-en="Interior design">تصميم داخلي</option><option value="curtains" data-ar="ستائر" data-en="Curtains">ستائر</option><option value="furniture" data-ar="أثاث" data-en="Furniture">أثاث</option><option value="maintenance" data-ar="صيانة" data-en="Maintenance">صيانة</option></select><span class="err" aria-live="polite"></span></div>
+            <div><label class="caps" for="f-district"><span data-l="ar">الحي</span><span data-l="en">District</span></label><input id="f-district" name="district" required autocomplete="address-level3"><span class="err" aria-live="polite"></span></div>
+            <div><label class="caps" for="f-date"><span data-l="ar">موعد الزيارة المفضل</span><span data-l="en">Preferred visit date</span></label><input id="f-date" name="date" type="date" required><span class="err" aria-live="polite"></span></div>
+            <div><label class="caps" for="f-period"><span data-l="ar">الفترة</span><span data-l="en">Time of day</span></label><select id="f-period" name="period"><option value="" data-ar="أي وقت" data-en="Any time">أي وقت</option><option value="morning" data-ar="صباحاً" data-en="Morning">صباحاً</option><option value="afternoon" data-ar="عصراً" data-en="Afternoon">عصراً</option><option value="evening" data-ar="مساءً" data-en="Evening">مساءً</option></select><span class="err" aria-live="polite"></span></div>
+            <div class="full"><label class="caps" for="f-notes"><span data-l="ar">ملاحظات (اختياري)</span><span data-l="en">Notes (optional)</span></label><textarea id="f-notes" name="notes"></textarea></div>
+            <div class="hp" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+            <div class="full"><button class="btn btn--fill" type="submit"><span data-l="ar">احجز الزيارة المجانية</span><span data-l="en">Book the free visit</span><svg aria-hidden="true"><use href="#arw"/></svg></button></div>
           </form>
+          <div class="lead-done" role="status" hidden>
+            <span class="lead-done__tick" aria-hidden="true"></span>
+            <h3 class="serif"><span class="ld-ok"><span data-l="ar">تم استلام طلبك</span><span data-l="en">Request received</span></span><span class="ld-fb"><span data-l="ar">كمّل طلبك على الواتساب</span><span data-l="en">Finish on WhatsApp</span></span></h3>
+            <p class="ld-ok"><span data-l="ar">رقم طلبك <b class="lead-done__id" dir="ltr"></b>. بنتواصل معك على جوالك لتأكيد موعد الزيارة.</span><span data-l="en">Your request number is <b class="lead-done__id" dir="ltr"></b>. We'll call your mobile to confirm the visit.</span></p>
+            <p class="ld-fb"><span data-l="ar">ما قدرنا نحفظ الطلب من الموقع، فتحنا لك الواتساب برسالة فيها بياناتك. اضغط «إرسال» هناك.</span><span data-l="en">We couldn't save the request from the site, so WhatsApp is open with your details. Press send there.</span></p>
+            <div class="lead-done__btns"><a class="btn lead-done__wa" href="#" target="_blank" rel="noopener"><span class="ld-ok"><span data-l="ar">أرسل التفاصيل على الواتساب (اختياري)</span><span data-l="en">Also send it on WhatsApp (optional)</span></span><span class="ld-fb"><span data-l="ar">افتح الواتساب</span><span data-l="en">Open WhatsApp</span></span></a><button class="lead-done__again" type="button"><span data-l="ar">طلب جديد</span><span data-l="en">New request</span></button></div>
+          </div>
+          </div>
           <div class="contact__rows" data-up>
             <div><small class="caps"><span data-l="ar">جوال / واتساب</span><span data-l="en">Mobile / WhatsApp</span></small><a href="tel:+966596475546" dir="ltr"><span data-l="ar" class="num">٠٥٩٦٤٧٥٥٤٦</span><span data-l="en">0596475546</span></a></div>
             <div><small class="caps"><span data-l="ar">البريد الإلكتروني</span><span data-l="en">Email</span></small><a href="mailto:customerservice@arabbuisness.com" dir="ltr">customerservice@arabbuisness.com</a></div>
@@ -382,15 +423,22 @@
     <span>© 2026 <span data-l="ar">أعمال العرب للتجارة</span><span data-l="en">Arab Business For Trading</span> · <span data-l="ar">الغرفة التجارية</span><span data-l="en">Chamber</span> <span dir="ltr">25923</span></span>
     <a class="foot__credit" href="https://wa.me/966566355615" target="_blank" rel="noopener" dir="ltr">Powered by <b>FDD team</b></a>
   </footer>
+  <nav class="dock" data-ar-aria="احجز أو تواصل" data-en-aria="Book or contact">
+    <a class="dock__book" href="#contact" data-book><span data-l="ar">احجز زيارة تصميم مجانية</span><span data-l="en">Book a free visit</span></a>
+    <a class="dock__ico" href="https://wa.me/966596475546" target="_blank" rel="noopener" data-ar-aria="واتساب" data-en-aria="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.3c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.3 8.3 0 1 1 12 20.3z"/></svg></a>
+    <button class="dock__ico" type="button" data-open-chat data-ar-aria="اسألنا" data-en-aria="Ask us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg></button>
+  </nav>
   <a class="wa" href="https://wa.me/966596475546" target="_blank" rel="noopener" data-ar-aria="تواصل عبر واتساب" data-en-aria="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.3c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.3 8.3 0 1 1 12 20.3z"/></svg></a>
 
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
-  <script src="app.js?v=39" defer></script>
-  <script src="projects.js?v=39" defer></script>
-  <script src="galcols.js?v=39" defer></script>
-  <script src="chat.js?v=39" defer></script>
-  <script src="tracks.js?v=39" defer></script>
+  <script src="track.js?v=41" defer></script>
+  <script src="app.js?v=41" defer></script>
+  <script src="projects.js?v=41" defer></script>
+  <script src="galcols.js?v=41" defer></script>
+  <script src="chat.js?v=41" defer></script>
+  <script src="tracks.js?v=41" defer></script>
+  <script src="lead.js?v=41" defer></script>
 </body>
 </html>

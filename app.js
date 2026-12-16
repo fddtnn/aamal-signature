@@ -32,27 +32,7 @@
     });
   });
 
-  /* ---------- contact -> WhatsApp ---------- */
-  var form = $(".contact form");
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var first = null, ar = L() === "ar";
-    $$("[required]", form).forEach(function (el) {
-      var v = el.value.trim(), bad = !v || (el.type === "tel" && v.replace(/\D/g, "").length < 9);
-      el.setAttribute("aria-invalid", String(bad));
-      var er = el.parentElement.querySelector(".err"); if (er) er.textContent = bad ? (ar ? "هذا الحقل مطلوب بشكل صحيح" : "Please complete this field correctly") : "";
-      if (bad && !first) first = el;
-    });
-    if (first) { first.focus(); return; }
-    var f = form.elements;
-    var rows = ar
-      ? ["السلام عليكم، طلب استشارة من موقع أعمال العرب:", "", "الاسم: " + f.name.value.trim(), "الجوال: " + f.phone.value.trim(), "", "المشروع:", f.message.value.trim()]
-      : ["Hello, a consultation request from the Arab Business website:", "", "Name: " + f.name.value.trim(), "Mobile: " + f.phone.value.trim(), "", "Project:", f.message.value.trim()];
-    var url = "https://wa.me/" + WA + "?text=" + encodeURIComponent(rows.join("\n"));
-    if (window.matchMedia("(pointer: coarse)").matches) location.href = url; else window.open(url, "_blank", "noopener");
-    $(".ok", form).classList.add("is-on");
-    window.AA_LAST_WA = url;
-  });
+  /* booking form lives in lead.js */
 
   setLang(L(), false);
 
@@ -82,7 +62,7 @@
     .from(".nav", { opacity: 0, y: -16, duration: 1 }, 0.8)
     .from(".kh__hint", { opacity: 0, duration: 1 }, 1.2);
   var kt = gsap.timeline({ scrollTrigger: { trigger: ".kh", start: "top top", end: "bottom bottom", scrub: 0.6 } });
-  kt.to(".kh__brand, .kh__hint", { opacity: 0, y: -20, duration: 0.12, ease: "none" }, 0)
+  kt.to(".kh__brand, .kh__hint", { autoAlpha: 0, y: -20, duration: 0.12, ease: "none" }, 0)
     .fromTo(mask, { "--ks": startSize() + "px" }, { "--ks": Math.max(window.innerWidth, window.innerHeight) * 7 + "px", duration: 0.7, ease: "power2.in" }, 0.05)
     // the sheer curtain draws open to both sides, then fades as the view opens
     .to(".kh__curtain i:nth-of-type(1)", { xPercent: -100, duration: 0.34, ease: "power2.inOut" }, 0)
@@ -90,7 +70,7 @@
     .to(".kh__curtain", { opacity: 0, duration: 0.25, ease: "none" }, 0.42)
     .to(".kh__full", { opacity: 1, duration: 0.15, ease: "none" }, 0.62)
     .to(".kh__shade", { opacity: 1, duration: 0.2, ease: "none" }, 0.7)
-    .fromTo(".kh__after", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, 0.78);
+    .fromTo(".kh__after", { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.2, ease: "power2.out" }, 0.78);
 
   // 2) the book: folded pages open flat while the strip slides across
   var mmq = gsap.matchMedia();
